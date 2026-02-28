@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>AnXiETy | Locking Out The Noise</title>
+    <meta name="title" content="AnXiETy | Locking Out The Noise">
+    <meta name="description" content="Sensory armor for a high-frequency world. Precision engineered streetwear.">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="AnXiETy | Sensory Armor">
+    <meta property="og:description" content="Locking out the noise. Dispatching Nationwide.">
+    <meta property="og:image" content="images/meta-preview.jpg">
+
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'YOUR_PIXEL_ID'); 
+    fbq('track', 'PageView');
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://js.paystack.co/v1/inline.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+
+    <a href="https://wa.me/2348167988149?text=I'm%20interested%20in%20acquiring%20gear." class="whatsapp-float" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="Support">
+    </a>
+
+    <div class="announcement-bar">DISPATCHING NATIONWIDE / FREE SHIPPING OVER NGN 50,000</div>
+
+    <nav>
+        <div class="logo">An<span>Xi</span>ETy</div>
+        <div class="nav-links">
+            <button class="text-link" onclick="toggleModal('sizeModal')">SIZE_INDEX</button>
+            <a href="#collection">COLLECTION</a>
+            <a href="#checkout" class="nav-cta">SECURE_ACCESS</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <div class="launch-badge">NEWLY LAUNCHED CLOTHING</div>
+            <h1 class="logo-main">An<span>Xi</span>ETy</h1>
+            <p class="slogan">LOCKING OUT THE NOISE</p>
+        </div>
+    </header>
+
+    <section class="manifesto">
+        <div class="container">
+            <h2 class="section-title">THE_MANIFESTO</h2>
+            <p class="manifesto-text">
+                The world is loud. We provide the mute button. <br><br>
+                <strong>AnXiETy</strong> was born in the middle of the noise. We engineer <strong>Sensory Armor</strong>—garments with purpose and silence woven into every fiber. <br>
+                <span>WE BUILD THE GEAR. YOU LOCK OUT THE NOISE.</span>
+            </p>
+        </div>
+    </section>
+
+    <main id="collection" class="products container">
+        <h2 class="section-title">ACTIVE_INVENTORY</h2>
+        <div class="product-grid">
+            
+            <div class="product-card">
+                <div class="badge">HEAVY</div>
+                <div class="img-frame">
+                    <img src="images/hoodie-front.jpg" class="img-main" alt="Front">
+                    <img src="images/hoodie-back.jpg" class="img-hover" alt="Back">
+                </div>
+                <h3>"PROTOCOL" HOODIE</h3>
+                <div class="price-row"><span id="price-hoodie"></span><button onclick="buy('hoodie')">ACQUIRE</button></div>
+            </div>
+
+            <div class="product-card">
+                <div class="img-frame">
+                    <img src="images/tee-front.jpg" class="img-main" alt="Front">
+                    <img src="images/tee-back.jpg" class="img-hover" alt="Back">
+                </div>
+                <h3>"RESET" TEE</h3>
+                <div class="price-row"><span id="price-tee"></span><button onclick="buy('tee')">ACQUIRE</button></div>
+            </div>
+
+            <div class="product-card">
+                <div class="badge">STABILITY</div>
+                <div class="img-frame">
+                    <img src="images/joggers-front.jpg" class="img-main" alt="Front">
+                    <img src="images/joggers-back.jpg" class="img-hover" alt="Back">
+                </div>
+                <h3>"CARGO" ARMOR</h3>
+                <div class="price-row"><span id="price-joggers"></span><button onclick="buy('joggers')">ACQUIRE</button></div>
+            </div>
+
+            <div class="product-card">
+                <div class="img-frame">
+                    <img src="images/shorts-front.jpg" class="img-main" alt="Front">
+                    <img src="images/shorts-back.jpg" class="img-hover" alt="Back">
+                </div>
+                <h3>"FLOW" SHORTS</h3>
+                <div class="price-row"><span id="price-shorts"></span><button onclick="buy('shorts')">ACQUIRE</button></div>
+            </div>
+
+            <div class="product-card">
+                <div class="badge">CORE</div>
+                <div class="img-frame">
+                    <img src="images/vest-front.jpg" class="img-main" alt="Front">
+                    <img src="images/vest-back.jpg" class="img-hover" alt="Back">
+                </div>
+                <h3>"CORE" VEST</h3>
+                <div class="price-row"><span id="price-vest"></span><button onclick="buy('vest')">ACQUIRE</button></div>
+            </div>
+
+            <div class="product-card">
+                <div class="img-frame">
+                    <img src="images/cap-front.jpg" class="img-main" alt="Front">
+                    <img src="images/cap-back.jpg" class="img-hover" alt="Back">
+                </div>
+                <h3>"STEALTH" CAP</h3>
+                <div class="price-row"><span id="price-cap"></span><button onclick="buy('cap')">ACQUIRE</button></div>
+            </div>
+
+        </div>
+    </main>
+
+    <section id="checkout" class="checkout-section container">
+        <div class="glass-vault">
+            <h2 class="vault-title">SECURE_GATEWAY</h2>
+            <form id="vaultForm">
+                <input type="email" id="email" placeholder="EMAIL_ADDRESS" required>
+                <div class="split">
+                    <input type="text" id="product" placeholder="SELECTED_ITEM" readonly>
+                    <select id="size"><option value="S">S</option><option value="M">M</option><option value="L">L</option><option value="XL">XL</option></select>
+                </div>
+                <textarea id="address" placeholder="DELIVERY_ADDRESS" required></textarea>
+                <input type="text" id="amountDisplay" placeholder="NGN 0.00" readonly class="price-display">
+                <input type="hidden" id="amount">
+                <button type="submit" class="pay-btn" id="mainPayBtn">INITIALIZE ACQUISITION</button>
+            </form>
+        </div>
+    </section>
+
+    <div id="sizeModal" class="modal hidden">
+        <div class="modal-content">
+            <h3>SIZE_INDEX</h3>
+            <table>
+                <tr><th>Size</th><th>Chest (in)</th></tr>
+                <tr><td>S</td><td>38-40</td></tr>
+                <tr><td>M</td><td>40-42</td></tr>
+                <tr><td>L</td><td>42-44</td></tr>
+                <tr><td>XL</td><td>44-46</td></tr>
+            </table>
+            <button class="pay-btn" onclick="toggleModal('sizeModal')">CLOSE</button>
+        </div>
+    </div>
+
+    <div id="successOverlay" class="modal hidden">
+        <div class="modal-content success-card">
+            <div class="success-icon">✔</div>
+            <h2>ACQUISITION COMPLETE</h2>
+            <p>Verification successful. Dispatch logs sent to your email.</p>
+            <div class="order-ref" id="orderRefDisplay">REF: #---------</div>
+            <button class="pay-btn" onclick="location.reload()">RETURN TO STORE</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
